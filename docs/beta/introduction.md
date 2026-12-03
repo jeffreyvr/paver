@@ -5,18 +5,10 @@ Paver is a framework agnostic block based editor. This editor has been made with
 The editor itself has been made with SortableJS and plain Javascript, and uses Alpine.js to a great extend.
 
 Dedicated packages for this editor have been made for:
-- [Laravel](/docs/beta/laravel-installation)
-- [WordPress](/docs/beta/wordpress-installation)
+- [Laravel](laravel-installation.md)
+- [WordPress](wordpress-installation.md)
 
-<hr> 
-
-<center>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6H5wA62fE14" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</center>
-
-📺 https://youtu.be/6H5wA62fE14
-
-<hr> 
+[![Paver introduction](https://img.youtube.com/vi/6H5wA62fE14/hqdefault.jpg)](https://www.youtube.com/watch?v=6H5wA62fE14) 
 
 ## Pre release
 

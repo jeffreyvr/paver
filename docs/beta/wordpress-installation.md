@@ -8,4 +8,4 @@ To install Paver, install the package using composer:
 composer require jeffreyvanrossum/paver-for-wordpress:dev-main
 ```
 
-See the dedicated [setup](/docs/beta/wordpress-setup) page on how to continue after installation.
+See the dedicated [setup](wordpress-setup.md) page on how to continue after installation.

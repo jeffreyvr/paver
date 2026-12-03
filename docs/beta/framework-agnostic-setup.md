@@ -19,7 +19,7 @@ On this instance, you can register your blocks.
 $paver->registerBlock(Text::class);
 ```
 
-For more about blocks, please refer to [Making blocks](/docs/beta/making-blocks).
+For more about blocks, please refer to [Making blocks](making-blocks.md).
 
 Finally, you can render the editor.
 

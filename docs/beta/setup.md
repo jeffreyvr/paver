@@ -19,7 +19,7 @@ $paver = Paver::instance();
 $paver->registerBlock(Text::class);
 ```
 
-To create blocks, see [Creating blocks](#making-blocks).
+To create blocks, see [Creating blocks](making-blocks.md).
 
 ## Render the editor
 

@@ -8,7 +8,7 @@
 - [Full example: a Summernote rich text option](#full-example-a-summernote-rich-text-option)
 - [Good to know](#good-to-know)
 
-Besides the [pre made options](/docs/{{version}}/block-options), you can write your own option classes. A custom option is a class that extends `Jeffreyvr\Paver\Blocks\Options\Option` and returns a string of HTML from its `render` method.
+Besides the [pre made options](block-options.md), you can write your own option classes. A custom option is a class that extends `Jeffreyvr\Paver\Blocks\Options\Option` and returns a string of HTML from its `render` method.
 
 ## Basic example
 
@@ -190,7 +190,7 @@ document.addEventListener('paver:option-init', (event) => {
 ```
 
 > **The resolver runs your code on your server.** Read
-> [Security](/docs/{{version}}/security) before exposing a method through it —
+> [Security](security.md) before exposing a method through it —
 > the arguments come from the browser and a public method on your option is a
 > public endpoint.
 

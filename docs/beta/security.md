@@ -56,7 +56,7 @@ default.
 
 ## The resolver runs your code
 
-The [resolver](/docs/{{version}}/custom-options#calling-your-options-php-from-the-browser)
+The [resolver](custom-options.md#calling-your-options-php-from-the-browser)
 lets an option call its own public methods from the browser. Paver checks two
 things: the class extends `Option` or `Block`, and the method is public and not
 static. It does not check anything else.
