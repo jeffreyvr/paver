@@ -1,27 +1,27 @@
 
 ### Getting started
-- [Introduction](/docs/{{version}}/introduction)
-- [Requirements](/docs/{{version}}/requirements)
+- [Introduction](/docs/beta/introduction)
+- [Requirements](/docs/beta/requirements)
 
 ### Essentials
-- [Making blocks](/docs/{{version}}/making-blocks)
-- [Block options](/docs/{{version}}/block-options)
-- [Custom options](/docs/{{version}}/custom-options)
-- [View templates](/docs/{{version}}/view-templates)
-- [Rendering](/docs/{{version}}/rendering)
-- [Storing](/docs/{{version}}/storing)
-- [Security](/docs/{{version}}/security)
+- [Making blocks](/docs/beta/making-blocks)
+- [Block options](/docs/beta/block-options)
+- [Custom options](/docs/beta/custom-options)
+- [View templates](/docs/beta/view-templates)
+- [Rendering](/docs/beta/rendering)
+- [Storing](/docs/beta/storing)
+- [Security](/docs/beta/security)
 
 ### Framework agnostic
-- [Installation](/docs/{{version}}/framework-agnostic-installation)
-- [Setup](/docs/{{version}}/framework-agnostic-setup)
+- [Installation](/docs/beta/framework-agnostic-installation)
+- [Setup](/docs/beta/framework-agnostic-setup)
 
 ### Laravel
-- [Installation](/docs/{{version}}/laravel-installation)
-- [Setup](/docs/{{version}}/laravel-setup)
+- [Installation](/docs/beta/laravel-installation)
+- [Setup](/docs/beta/laravel-setup)
 
 ### WordPress
-- [Introduction](/docs/{{version}}/wordpress-introduction)
-- [Installation](/docs/{{version}}/wordpress-installation)
-- [Setup](/docs/{{version}}/wordpress-setup)
-- [Block options](/docs/{{version}}/wordpress-block-options)
+- [Introduction](/docs/beta/wordpress-introduction)
+- [Installation](/docs/beta/wordpress-installation)
+- [Setup](/docs/beta/wordpress-setup)
+- [Block options](/docs/beta/wordpress-block-options)
